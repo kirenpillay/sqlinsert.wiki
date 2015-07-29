@@ -1,6 +1,6 @@
 Welcome to the sqlinsert wiki!
 
-Introduction
+# Introduction
 
 This Eclipse plugin is meant to allow you to export a result set from an SQL query as a set of SQL Insert statements.
 This is useful for creating database scripts where you are trying to copy data to a new database table.
@@ -9,8 +9,8 @@ This useful functionality isn't available in stock-standard Eclipse, hopefully i
 
 ![Eclipse sql insert plugin](https://github.com/kirenpillay/sqlinsert/blob/master/images/sqlinsert.png)
 
-Usage:
-======
+# Usage
+
 
 1. From the SQL Sheet, perform a query such as SELECT * from MYTABLE;
 2. From the Results window, right-click and under the Export Results, select the Format as "Export as SQL Insert"
@@ -19,8 +19,7 @@ Usage:
     INSERT INTO INFO (id,NAME,SURNAME,AGE) VALUES (1,'Kiren','Pillay','41');
     INSERT INTO INFO (id,NAME,SURNAME,AGE) VALUES (3,'Joe ','Blog','35');
 
-NB:
-==
+# NB
 
 This plugin is rudimentary. It is expecting the query to be of the form
 SELECT * from SOME_TABLE [where etc. etc ].
