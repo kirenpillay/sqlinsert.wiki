@@ -13,14 +13,15 @@ This basic functionality isn't available in stock-standard Eclipse, hopefully it
 
 1. From the SQL Sheet, perform a query such as SELECT * from MYTABLE;
 2. From the Results window, right-click and under the Export Results, select the Format as "Export as SQL Insert"
-
-# Better Alternatives
-Looks like someone has already solved this problem! Guess you can play around with this code if to see how it works, quite simple really.
-See [sql-insert-generator](https://marketplace.eclipse.org/content/sql-insert-script-generator)
 3. Choose the filename, and click Ok.
 4. Voila, SQL Insert script should be created with contents as shown in example below:
     INSERT INTO INFO (id,NAME,SURNAME,AGE) VALUES (1,'Kiren','Pillay','41');
     INSERT INTO INFO (id,NAME,SURNAME,AGE) VALUES (3,'Joe ','Blog','35');
+
+
+# Better Alternatives
+Looks like someone has already solved this problem! Guess you can play around with this code if to see how it works, quite simple really.
+See [sql-insert-generator](https://marketplace.eclipse.org/content/sql-insert-script-generator)
 
 # NB
 
