@@ -5,6 +5,8 @@ This is useful for creating database scripts where you are trying to copy data t
 
 This useful functionality isn't available in stock Eclipse, hopefully it will be added some time soon.
 
+![Eclipse sql insert plugin](https://github.com/kirenpillay/sqlinsert/blob/master/images/sqlinsert.png)
+
 Usage:
 ======
 
