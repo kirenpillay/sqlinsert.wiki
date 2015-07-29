@@ -19,9 +19,11 @@ This basic functionality isn't available in stock-standard Eclipse, hopefully it
     INSERT INTO INFO (id,NAME,SURNAME,AGE) VALUES (3,'Joe ','Blog','35');
 
 
-# Better Alternatives
-Looks like someone has already solved this problem! Guess you can play around with this code if to see how it works, quite simple really.
+# Alternatives
+Looks like someone has already solved this problem! 
 See [sql-insert-generator](https://marketplace.eclipse.org/content/sql-insert-script-generator)
+
+I think my implementation, while basic and bare-bones is a bit more intuitive to use, let me know what you think.
 
 # NB
 
