@@ -2,8 +2,7 @@ Welcome to the sqlinsert wiki!
 
 # Introduction
 
-This Eclipse plugin is meant to allow you to export a result set from an SQL query as a set of SQL Insert statements.
-This is useful for creating database scripts where you are trying to copy data to a new database table.
+This Eclipse plugin is meant to allow you to export a result set from an SQL query as a set of SQL Insert statements. This is useful for creating database scripts to copy data to a new database.
 
 This basic functionality isn't available in stock-standard Eclipse, hopefully it will be added some time soon.
 
