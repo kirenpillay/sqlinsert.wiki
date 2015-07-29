@@ -28,6 +28,10 @@ It expects the form so it can extract the table_name for the final query. Unfort
 Hope this helps you like it helped me!
 Kiren
 
+# Installation
+
+Unzip into your eclipse directory.
+
 Supported Versions:
 1. Luna
 
