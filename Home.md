@@ -30,7 +30,7 @@ I think my implementation, while basic and bare-bones is a bit more intuitive to
 This plugin is rudimentary. It is expecting the query to be of the form
 SELECT * from SOME_TABLE [where etc. etc ].
 
-It expects the form so it can extract the table_name for the final query. Unfortunately the tablename isn't visible at the point where the output is meant to be generated.
+It expects this form so it can extract the table_name for the result file's insert statements. (Unfortunately the tablename isn't visible at the point where the output is meant to be generated, so had to use this method).
 
 Hope this helps you like it helped me!
 Kiren
